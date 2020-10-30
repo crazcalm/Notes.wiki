@@ -55,4 +55,13 @@ Instructions for installation can be found on their [website](https://podman.io/
 - [website](https://starship.rs/)
 - Install command: `curl -fsSL https://starship.rs/install.sh | bash`
 
+### Vim
+[Link to instructions](https://itsfoss.com/vim-8-release-install/)
+
+#### Steps in Guide:
+```
+sudo add-apt-repository ppa:jonathonf/vim
+sudo apt update
+sudo apt install vim
+```
 
