@@ -47,3 +47,8 @@ Manage all python installations with pyenv
 The [Rust website](https://www.rust-lang.org/tools/install) has the following install instructions.
 
 `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
+
+### Podman (Docker alternative)
+Instructions for installation can be found on their [website](https://podman.io/getting-started/installation).
+
+
