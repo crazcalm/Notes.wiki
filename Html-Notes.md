@@ -1,2 +1,15 @@
 # Resources
 - [HTML5 Boilerplate](https://html5boilerplate.com/)
+
+# Docker Notes:
+## Nginx example:
+- Assumption: Your index.html file is located at `/home/crazcalm/Documents/Github/HTML5_boilerplate`
+- `podman run --name some-nginx -p 8080:80 --rm -v /home/crazcalm/Documents/Github/HTML5_boilerplate:/usr/share/nginx/html:ro -d nginx`
+
+The above command creates a new container with the following properties:
+- name `some-nginx`
+- mapping container's port 80 to your localhost:8080
+- creates a volume that maps `/Documents/Github/HTML5_boilerplate` to the containers `/usr/share/nginx/html` (the `:ro` is for Read-Only)
+- `--rm` will remove the container after it stops
+- `-d` run the container as a daemon
+- `nginx` is the name of the container you are pulling from online (most likely docker hub or Quay.io ). 
