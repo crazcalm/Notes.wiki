@@ -51,4 +51,8 @@ The [Rust website](https://www.rust-lang.org/tools/install) has the following in
 ### Podman (Docker alternative)
 Instructions for installation can be found on their [website](https://podman.io/getting-started/installation).
 
+### Starship (Terminal Prompt)
+- [website](https://starship.rs/)
+- Install command: `curl -fsSL https://starship.rs/install.sh | bash`
+
 
