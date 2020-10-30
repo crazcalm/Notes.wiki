@@ -21,7 +21,7 @@ You should see `sudo:x:27:<username>`
 - [Create a user with sudo privileges](https://github.com/crazcalm/Notes/wiki/Initializing-Servers#creating-a-new-user-with-root-privileges)
 - Switch to the newly create user
 - If needed, generate ssh keys with the `ssh-keygen` command.
-- Within the `.ssh/known_hosts` file, add your public ssh key (`id_rsa.pub` from your client machine).
+- Within the `.ssh/authorized_keys` file, add your public ssh key (`id_rsa.pub` from your client machine).
 - Verify that you can ssh into the server (`ssh <username>@ip`).
 - Log out of the server, and then log in again using `ssh-copy-id <username>@ip`
 - Verify that you can log in without a password (`ssh <username>@ip`)
