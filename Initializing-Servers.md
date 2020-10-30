@@ -34,6 +34,7 @@ Uses locally available keys to authorize logins on a remote machine
 - tmux
 - htop
 - sqlite3
+- snapd ([Ubuntu snaps](https://snapcraft.io/install/snap-store/ubuntu#install))
 
 ### Python
 Manage all python installations with pyenv
