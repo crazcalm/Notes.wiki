@@ -1,0 +1,30 @@
+## Creating a new user with Root Privileges
+
+[link to guide](https://www.liquidweb.com/kb/how-to-add-a-user-and-grant-root-privileges-on-ubuntu-16-04/)
+
+### Takeaways
+- `adduser <username>` will create a user with a home directory for you.
+- `usermod -aG sudo <username>` will give that user sudo privileges. 
+- You can verify that the new user by doing the following:
+```
+# Switch to the new user
+su - <username>
+
+# Verify that the new user is in the sudo user group
+grep '^sudo' /etc/group
+```
+You should see `sudo:x:27:<username>`
+
+
+## Save your ssh key on the server
+- Create a temporary session on the server (This will log you in as root).
+- Create a user with sudo privileges
+- Switch to the newly create user
+- If needed, generate ssh keys with the `ssh-keygen` command.
+- Within the `.ssh/known_hosts` file, add your public ssh key (`id_rsa.pub` from your client machine).
+- Verify that you can ssh into the server (`ssh <username>@ip`).
+- Log out of the server, and then log in again using `ssh-copy-id <username>@ip`
+- Verify that you can log in without a password (`ssh <username>@ip`)
+
+### ssh-copy-id
+Uses locally available keys to authorize logins on a remote machine
