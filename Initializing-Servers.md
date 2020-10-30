@@ -41,3 +41,8 @@ Manage all python installations with pyenv
 #### Pyenv
 - List of system dependencies that should be installed can be found on the [installation wiki](https://github.com/pyenv/pyenv/wiki/Common-build-problems).
 - [Pyenv installer](https://github.com/pyenv/pyenv-installer) command: `curl https://pyenv.run | bash`
+
+### Rust
+The [Rust website](https://www.rust-lang.org/tools/install) has the following install instructions.
+
+`curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
