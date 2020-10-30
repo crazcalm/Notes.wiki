@@ -28,3 +28,16 @@ You should see `sudo:x:27:<username>`
 
 ### ssh-copy-id
 Uses locally available keys to authorize logins on a remote machine
+
+## Programs to install
+### sudo apt install list
+- tmux
+- htop
+- sqlite3
+
+### Python
+Manage all python installations with pyenv
+
+#### Pyenv
+- List of system dependencies that should be installed can be found on the [installation wiki](https://github.com/pyenv/pyenv/wiki/Common-build-problems).
+- [Pyenv installer](https://github.com/pyenv/pyenv-installer) command: `curl https://pyenv.run | bash`
