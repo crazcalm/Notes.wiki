@@ -18,7 +18,7 @@ You should see `sudo:x:27:<username>`
 
 ## Save your ssh key on the server
 - Create a temporary session on the server (This will log you in as root).
-- [Create a user with sudo privileges](https://github.com/crazcalm/Notes/wiki/Initializing-Servers#takeaways)
+- [Create a user with sudo privileges](https://github.com/crazcalm/Notes/wiki/Initializing-Servers#creating-a-new-user-with-root-privileges)
 - Switch to the newly create user
 - If needed, generate ssh keys with the `ssh-keygen` command.
 - Within the `.ssh/known_hosts` file, add your public ssh key (`id_rsa.pub` from your client machine).
