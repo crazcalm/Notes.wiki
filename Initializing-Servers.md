@@ -65,3 +65,13 @@ sudo apt update
 sudo apt install vim
 ```
 
+#### Basic Vim Rustlang Setup
+[Youtube video](https://www.youtube.com/watch?v=kaIFf2J-JSk) that goes over it.
+
+
+### Node
+Use [nvm](https://github.com/nvm-sh/nvm) (Node Version Manager) to manage Node
+
+#### NVM
+Go to the [github page](https://github.com/nvm-sh/nvm) and run the install curl script.
+
