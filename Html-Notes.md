@@ -6,6 +6,8 @@
   - A portfolio like site to display the power of HTML and CSS (with some use of JS).
 - [inkscape](https://inkscape.org/)
   - Tool to create SVGs ( Scalable Vector Graphics)
+- [tinypng](https://tinypng.com/)
+  - PNG and JPEG compression/optimization
 
 # Docker Notes:
 ## Nginx example:
