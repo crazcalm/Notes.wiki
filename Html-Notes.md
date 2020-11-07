@@ -3,7 +3,10 @@
 - [HTML and CSS validator](https://validator.w3.org/)
   - It has a [github repo](https://github.com/validator/validator) that talks about the api and the docker image.
 - [Codepen](https://codepen.io/)
-  - A portfolio like site to display the power of HTML and CSS (with some use of JS). 
+  - A portfolio like site to display the power of HTML and CSS (with some use of JS).
+- [inkscape](https://inkscape.org/)
+  - Tool to create SVGs ( Scalable Vector Graphics)
+
 # Docker Notes:
 ## Nginx example:
 - Assumption: Your index.html file is located at `/home/crazcalm/Documents/Github/HTML5_boilerplate`
