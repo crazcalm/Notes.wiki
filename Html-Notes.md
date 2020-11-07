@@ -8,6 +8,7 @@
   - Tool to create SVGs ( Scalable Vector Graphics)
 - [tinypng](https://tinypng.com/)
   - PNG and JPEG compression/optimization
+- [MDN page detailing how to handle common HTML and CSS problems](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/HTML_and_CSS)
 
 # Docker Notes:
 ## Nginx example:
