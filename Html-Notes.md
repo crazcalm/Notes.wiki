@@ -1,5 +1,7 @@
 # Resources
 - [HTML5 Boilerplate](https://html5boilerplate.com/)
+- [HTML and CSS validator](https://validator.w3.org/)
+  - It has a [github repo](https://github.com/validator/validator) that talks about the api and the docker image.
 
 # Docker Notes:
 ## Nginx example:
