@@ -75,3 +75,7 @@ Use [nvm](https://github.com/nvm-sh/nvm) (Node Version Manager) to manage Node
 #### NVM
 Go to the [github page](https://github.com/nvm-sh/nvm) and run the install curl script.
 
+### Java
+Instruction can be found [here](https://linoxide.com/ubuntu-how-to/install-java-ubuntu-20-04/).
+- `sudo apt install default-jre`
+
