@@ -77,5 +77,8 @@ Go to the [github page](https://github.com/nvm-sh/nvm) and run the install curl 
 
 ### Java
 Instruction can be found [here](https://linoxide.com/ubuntu-how-to/install-java-ubuntu-20-04/).
-- `sudo apt install default-jre`
+```
+sudo apt install default-jre
+sudo apt install default-jdk
+````
 
