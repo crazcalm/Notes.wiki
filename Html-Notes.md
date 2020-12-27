@@ -14,7 +14,7 @@
 - [HTML Spec](https://html.spec.whatwg.org/)
   - Very informative and has plenty of examples and tutorials.
 - [How to read the CSS spec](https://www.w3.org/Style/CSS/read.en.html)
-  - Guide to how you should go about reading the CSS Spec.
+  - Guide on how you should go about reading the CSS Spec.
 
 
 # Docker Notes:
