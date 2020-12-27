@@ -11,6 +11,10 @@
 - [MDN page detailing how to handle common HTML and CSS problems](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/HTML_and_CSS)
 - [Favicon generator](https://favicon.io/favicon-converter/)
   - Takes your square image and generates the different sizes your need for favicon icons.
+- [HTML Spec](https://html.spec.whatwg.org/)
+  - Very informative and has plenty of examples and tutorials.
+- [How to read the CSS spec](https://www.w3.org/Style/CSS/read.en.html)
+  - Guide to how you should go about reading the CSS Spec.
 
 
 # Docker Notes:
